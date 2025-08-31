@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data / models / results
+data/*
+!data/.gitkeep
+models/
+outputs/
+logs/
+
+# Notebooks (optional to version)
+notebooks/*
+!notebooks/.gitkeep
+
+# OS / IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
